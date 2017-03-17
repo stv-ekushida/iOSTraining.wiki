@@ -27,8 +27,8 @@ http://api.gnavi.co.jp/api/manual/restsearch/
 | パラメータ名 | 必須 | 型 | 説明 | 備考 |
 |---|---|---|---|---|
 |keyid|◯| string | アクセスキー |ぐるなびより提供されたアクセスキー|
-|format|◯| string| レスポンス形式| xmlまたはjson(callback関数指定時にJSONP形式で出力) |
-
+|format| | string| レスポンス形式| xmlまたはjson(callback関数指定時にJSONP形式で出力) |
+|areacode_l| | string| エリアLコード| コードはエリアLマスタ取得APIより取得 |
 
 
 
