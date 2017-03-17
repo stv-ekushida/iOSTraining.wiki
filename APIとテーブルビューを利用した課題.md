@@ -32,4 +32,8 @@ http://api.gnavi.co.jp/api/manual/restsearch/
 |hit_per_page| | integer| ヒット件数| 一度リクエストで得るレスポンスデータの最大件数（デフォルト:10） |
 |offset| | integer| 検索開始位置| 検索開始レコードの位置（デフォルト:1） |
 
+### レスポンスデータ
+
+
+
 
