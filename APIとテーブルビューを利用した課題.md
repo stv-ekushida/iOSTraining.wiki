@@ -15,10 +15,5 @@ plistファイルより東京のエリア情報を取得し、一覧形式で画
 ※なお、1リクエストあたりの取得件数は50件とする。<br>
 一覧の最下部へスクロールしたときに、51件目以降を追加で取得する。<br>
 
-<img width="200" alt="2017-03-17 21 46 49" src="https://cloud.githubusercontent.com/assets/9479568/24043852/08710bee-0b5c-11e7-8ffb-0391498c0ba4.png">
-
-<br><br>
-一覧の最下部へスクロールしたときに、インジケーターを表示し、追加で取得する。
-
 <img width="200" alt="2017-03-17 21 47 52" src="https://cloud.githubusercontent.com/assets/9479568/24043859/0cd6fbee-0b5c-11e7-88f3-ee650d216b8f.png">
 
