@@ -34,8 +34,8 @@ http://api.gnavi.co.jp/api/manual/restsearch/
 
 ### レスポンスデータ
 
-<img width="600" alt="2017-03-17 22 24 46" src="https://cloud.githubusercontent.com/assets/9479568/24044957/c8032952-0b60-11e7-8a9c-c3c7c3195859.png">
-<img width="600" alt="2017-03-17 22 25 19" src="https://cloud.githubusercontent.com/assets/9479568/24044965/cb49d534-0b60-11e7-9ca7-f3a9a137b0db.png">
-<img width="600" alt="2017-03-17 22 26 04" src="https://cloud.githubusercontent.com/assets/9479568/24044967/cd878dbe-0b60-11e7-830b-bddda412c823.png">
+<img width="1000" alt="2017-03-17 22 24 46" src="https://cloud.githubusercontent.com/assets/9479568/24044957/c8032952-0b60-11e7-8a9c-c3c7c3195859.png">
+<img width="1000" alt="2017-03-17 22 25 19" src="https://cloud.githubusercontent.com/assets/9479568/24044965/cb49d534-0b60-11e7-9ca7-f3a9a137b0db.png">
+<img width="1000" alt="2017-03-17 22 26 04" src="https://cloud.githubusercontent.com/assets/9479568/24044967/cd878dbe-0b60-11e7-830b-bddda412c823.png">
 
 
