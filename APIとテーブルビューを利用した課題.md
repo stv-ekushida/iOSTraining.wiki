@@ -30,6 +30,6 @@ http://api.gnavi.co.jp/api/manual/restsearch/
 |format| | string| レスポンス形式| xmlまたはjson(callback関数指定時にJSONP形式で出力) |
 |areacode_l| | string| エリアLコード| コードはエリアLマスタ取得APIより取得 |
 |hit_per_page| | integer| ヒット件数| 一度リクエストで得るレスポンスデータの最大件数（デフォルト:10） |
-|offset_page| | integer| 検索開始ページ| 検索開始ページ位置（デフォルト:1） |
+|offset| | integer| 検索開始位置| 検索開始レコードの位置（デフォルト:1） |
 
 
