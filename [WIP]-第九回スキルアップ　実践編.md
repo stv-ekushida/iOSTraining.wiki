@@ -9,8 +9,13 @@ Twitterクライアントアプリを作成してください。<br>
 オンライン時はTwitter APIを利用してタイムラインを表示してください。<br>
 オフライン時は、画面中央に、「通信環境の良い場所で再度お試しください。」と表示してください。<br>
 
-・タイムライン取得API<br>
+・タイムライン一覧取得API<br>
 https://api.twitter.com/1.1/statuses/home_timeline.json<br>
+https://dev.twitter.com/rest/reference/get/statuses/home_timeline<br><br>
+
+・指定ユーザのタイムライン一覧取得API<br>
+https://api.twitter.com/1.1/statuses/user_timeline.json<br>
+https://dev.twitter.com/rest/reference/get/statuses/user_timeline
 
 ### サムネイル画像について
 サムネイル画像は、アプリ内に保存されていないときは、オンラインから取得し、取得した画像をアプリ内に保存してください。<br>
@@ -20,8 +25,45 @@ https://api.twitter.com/1.1/statuses/home_timeline.json<br>
 120分
 
 ## 画面構成
-### 設定画面（Twitterのアカウント情報）
+### 1.設定画面（Twitterのアカウント情報）
+予め、アカウントを作成しておいてください。<br>
+本画面は、設定画面のため作成不要です。
+
 <img width="320" alt="2017-08-11 8 04 03" src="https://user-images.githubusercontent.com/9479568/29195861-b3278950-7e6b-11e7-912d-43f8e6fe670a.png">
 
-### タイムライン画面
+### 2.タイムライン画面
 <img width="320" alt="2017-08-11 7 45 17" src="https://user-images.githubusercontent.com/9479568/29195625-688cf502-7e6a-11e7-9fa2-7a531abf6ed2.png">
+
+#### 2.1. 表示項目
+表示項目は、下記のとおりです。<br>
+表示件数は、上位50件とする。
+
+|表示項目| 取得元　 |
+|---|---|
+|ユーザ名| タイムラインAPIのname|
+|スクリーン名| タイムラインAPIのscreen_name |
+|サムネイル画像| タイムラインAPIのprofile_image_url_httpsから取得 |
+|ツイート文言| タイムラインAPIのtext |
+
+#### 2.2. アクション
+・タイムラインの該当セルをタップすると、指定ユーザのタイムライン画面へ遷移する
+
+### 3.指定ユーザのタイムライン画面
+
+#### 3.1. 表示項目
+表示項目は、下記のとおりです。<br>
+表示件数は、上位20件とする。
+
+|表示項目| 取得元　 |
+|---|---|
+|ユーザ名| タイムラインAPIのname|
+|スクリーン名| タイムラインAPIのscreen_name |
+|サムネイル画像| タイムラインAPIのprofile_image_url_httpsから取得 |
+|ツイート文言| タイムラインAPIのtext |
+
+#### 3.2. アクション
+・戻るボタンを押下すると、タイムライン画面へ戻る
+
+## 制限事項
+特になし。<br>
+ライブラリ等自由に使って結構です。
