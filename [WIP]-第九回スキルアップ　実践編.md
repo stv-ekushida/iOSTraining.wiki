@@ -18,7 +18,8 @@ https://api.twitter.com/1.1/statuses/user_timeline.json<br>
 https://dev.twitter.com/rest/reference/get/statuses/user_timeline
 
 ### サムネイル画像について
-サムネイル画像は、アプリ内に保存されていないときは、オンラインから取得し、取得した画像をアプリ内に保存してください。<br>
+サムネイル画像は、アプリ内に保存されていないときは、オンラインから取得し、<br>
+取得した画像をアプリ内に保存してください。<br>
 アプリ内に保存されている場合は、その画像を利用して画面に表示してください。
 
 ## 制限時間
