@@ -33,7 +33,7 @@ https://dev.twitter.com/rest/reference/get/statuses/user_timeline
 <img width="320" alt="2017-08-11 8 04 03" src="https://user-images.githubusercontent.com/9479568/29195861-b3278950-7e6b-11e7-912d-43f8e6fe670a.png">
 
 ### 2.タイムライン画面
-<img width="320" alt="2017-08-11 7 45 17" src="https://user-images.githubusercontent.com/9479568/29195625-688cf502-7e6a-11e7-9fa2-7a531abf6ed2.png">
+<img width="320" alt="2017-08-14 8 12 00" src="https://user-images.githubusercontent.com/9479568/29254072-5c8b2cc8-80c8-11e7-9fd6-8dbccd3f5c34.png">
 
 #### 2.1. 表示項目
 表示項目は、下記のとおりです。<br>
