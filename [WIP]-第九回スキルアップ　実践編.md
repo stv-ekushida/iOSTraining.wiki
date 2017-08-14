@@ -41,9 +41,9 @@ https://dev.twitter.com/rest/reference/get/statuses/user_timeline
 
 |表示項目| 取得元　 |
 |---|---|
-|ユーザ名| タイムラインAPIのname|
-|スクリーン名| タイムラインAPIのscreen_name |
-|サムネイル画像| タイムラインAPIのprofile_image_url_httpsから取得 |
+|ユーザ名| タイムラインAPIのuser.name|
+|スクリーン名| タイムラインAPIのuser.screen_name |
+|サムネイル画像| タイムラインAPIのuser.profile_image_url_httpsから取得 |
 |ツイート文言| タイムラインAPIのtext |
 
 #### 2.2. アクション
@@ -57,9 +57,9 @@ https://dev.twitter.com/rest/reference/get/statuses/user_timeline
 
 |表示項目| 取得元　 |
 |---|---|
-|ユーザ名| タイムラインAPIのname|
-|スクリーン名| タイムラインAPIのscreen_name |
-|サムネイル画像| タイムラインAPIのprofile_image_url_httpsから取得 |
+|ユーザ名| タイムラインAPIのuser.name|
+|スクリーン名| タイムラインAPIのuser.screen_name |
+|サムネイル画像| タイムラインAPIのuser.profile_image_url_httpsから取得 |
 |ツイート文言| タイムラインAPIのtext |
 
 #### 3.2. アクション
