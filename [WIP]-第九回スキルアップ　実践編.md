@@ -6,6 +6,9 @@ Twitterクライアントアプリを作成してください。<br>
 なお、ログインされていない場合は、設定画面へ遷移させること。<br>
 
 ### 利用するAPIについて
+利用するAPIは、下記のとおりです。<br>
+通信中は、インジケータを表示し、通信中である旨をユーザにわかるようにしてください。
+
 #### タイムライン一覧取得API<br>
 https://api.twitter.com/1.1/statuses/home_timeline.json<br>
 https://dev.twitter.com/rest/reference/get/statuses/home_timeline<br><br>
