@@ -7,7 +7,7 @@ Twitterクライアントアプリを作成してください。<br>
 
 ### 通信環境について
 オンライン時はTwitter APIを利用してタイムラインを表示してください。<br>
-オフライン時は、画面中央に、「通信環境の良い場所で再度お試しください。」と表示してください。<br>
+オフライン時は、「通信環境の良い場所で再度お試しください。」とアラートを表示してください。<br>
 
 ・タイムライン一覧取得API<br>
 https://api.twitter.com/1.1/statuses/home_timeline.json<br>
@@ -50,6 +50,7 @@ https://dev.twitter.com/rest/reference/get/statuses/user_timeline
 ・タイムラインの該当セルをタップすると、指定ユーザのタイムライン画面へ遷移する
 
 ### 3.指定ユーザのタイムライン画面
+<img width="280" alt="2017-08-15 12 24 33" src="https://user-images.githubusercontent.com/9479568/29301081-c0610f32-81b4-11e7-9b70-228aa5914c3b.png">
 
 #### 3.1. 表示項目
 表示項目は、下記のとおりです。<br>
