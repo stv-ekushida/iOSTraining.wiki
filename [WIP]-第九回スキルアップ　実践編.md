@@ -6,11 +6,11 @@ Twitterクライアントアプリを作成してください。<br>
 なお、ログインされていない場合は、設定画面へ遷移させること。<br>
 
 ### 利用するAPIについて
-・タイムライン一覧取得API<br>
+#### タイムライン一覧取得API<br>
 https://api.twitter.com/1.1/statuses/home_timeline.json<br>
 https://dev.twitter.com/rest/reference/get/statuses/home_timeline<br><br>
 
-・指定ユーザのタイムライン一覧取得API<br>
+#### 指定ユーザのタイムライン一覧取得API<br>
 https://api.twitter.com/1.1/statuses/user_timeline.json<br>
 https://dev.twitter.com/rest/reference/get/statuses/user_timeline
 
