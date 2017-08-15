@@ -64,7 +64,7 @@ https://dev.twitter.com/rest/reference/get/statuses/user_timeline
 |ツイート文言| タイムラインAPIのtext |
 
 #### 3.2. アクション
-・戻るボタンを押下すると、タイムライン画面へ戻る
+・タイムラインボタンを押下すると、タイムライン画面へ戻る
 
 ## 制限事項
 特になし。<br>
