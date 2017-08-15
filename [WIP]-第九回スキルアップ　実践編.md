@@ -28,7 +28,7 @@ https://dev.twitter.com/rest/reference/get/statuses/user_timeline
 ## 画面構成
 ### 1.設定画面（Twitterのアカウント情報）
 予め、アカウントを作成しておいてください。<br>
-本画面は、設定画面のため作成不要です。
+本画面は、iPhoneの設定画面のため作成不要です。
 
 <img width="320" alt="2017-08-11 8 04 03" src="https://user-images.githubusercontent.com/9479568/29195861-b3278950-7e6b-11e7-912d-43f8e6fe670a.png">
 
