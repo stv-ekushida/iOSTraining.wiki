@@ -5,10 +5,7 @@ Twitterクライアントアプリを作成してください。<br>
 ログインは、端末内に登録されているTwitterアカウントを使用してください。<br>
 なお、ログインされていない場合は、設定画面へ遷移させること。<br>
 
-### 通信環境について
-オンライン時はTwitter APIを利用してタイムラインを表示してください。<br>
-オフライン時は、「通信環境の良い場所で再度お試しください。」とアラートを表示してください。<br>
-
+### 利用するAPIについて
 ・タイムライン一覧取得API<br>
 https://api.twitter.com/1.1/statuses/home_timeline.json<br>
 https://dev.twitter.com/rest/reference/get/statuses/home_timeline<br><br>
@@ -21,6 +18,10 @@ https://dev.twitter.com/rest/reference/get/statuses/user_timeline
 サムネイル画像は、アプリ内に保存されていないときは、オンラインから取得し、<br>
 取得した画像をアプリ内に保存してください。<br>
 アプリ内に保存されている場合は、その画像を利用して画面に表示してください。
+
+### 通信環境について
+オンライン時はTwitter APIを利用してタイムラインを表示してください。<br>
+オフライン時は、「通信環境の良い場所で再度お試しください。」とアラートを表示してください。<br>
 
 ## 制限時間
 120分
