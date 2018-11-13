@@ -35,6 +35,7 @@ https://github.com/ddd503/Image-Resource/raw/master/customtransition.mov
 #### 表示する情報について
 アプリ内で表示する情報は、当日に配布するjsonファイルから読み込んでください<br><br>
 レスポンスデータ<br>
+
 |Key|Value|
 |-------|-------|
 |title|エリア名|
