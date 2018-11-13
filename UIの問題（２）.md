@@ -23,6 +23,7 @@ https://github.com/ddd503/Image-Resource/raw/master/customtransition.mov
 ### 2.詳細画面
 
 <img width="350" alt="menu_screen" src="https://raw.githubusercontent.com/ddd503/Image-Resource/master/detailview.png">
+
 #### 2.1. 表示項目
 * 店舗イメージ
 * 店舗名
