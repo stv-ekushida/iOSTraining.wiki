@@ -5,6 +5,7 @@
 ## 画面構成
 ### 1.飲食店一覧画面
 <img width="350" alt="job_screen" src="https://raw.githubusercontent.com/ddd503/Image-Resource/master/listview.png">
+
 #### 1.1. 表示項目
 表示項目は、下記のとおりです。<br>
 * エリア名（例：新宿・代々木のお店）
